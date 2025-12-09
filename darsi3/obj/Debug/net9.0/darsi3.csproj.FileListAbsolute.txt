@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\C# darsi3\darsi3\bin\Debug\net9.0\darsi3.exe
+C:\Users\Hp\Desktop\C# darsi3\darsi3\bin\Debug\net9.0\darsi3.deps.json
+C:\Users\Hp\Desktop\C# darsi3\darsi3\bin\Debug\net9.0\darsi3.runtimeconfig.json
+C:\Users\Hp\Desktop\C# darsi3\darsi3\bin\Debug\net9.0\darsi3.dll
+C:\Users\Hp\Desktop\C# darsi3\darsi3\bin\Debug\net9.0\darsi3.pdb
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.AssemblyInfo.cs
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.dll
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\refint\darsi3.dll
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.pdb
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\darsi3.genruntimeconfig.cache
+C:\Users\Hp\Desktop\C# darsi3\darsi3\obj\Debug\net9.0\ref\darsi3.dll
